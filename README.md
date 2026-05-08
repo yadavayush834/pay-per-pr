@@ -307,16 +307,4 @@ This project is built using a **multi-agent AI workflow**:
 
 ---
 
-## 📜 License
 
-MIT License — see [LICENSE](LICENSE) for details.
-
----
-
-<div align="center">
-
-**Built with ☕ and AI agents on Solana**
-
-*Pay developers for the PRs that matter.*
-
-</div>
